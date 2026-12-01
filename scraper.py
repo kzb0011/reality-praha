@@ -124,6 +124,8 @@ RK_SELLERS = [
 RK_SELLER_IDS = {"19659032", "19127202", "19056743", "19006547", "19623771", "21100492", "19135889", "19165354", "19117937", "19208053", "19151196", "19194521", "19057417", "19058815", "19135727", "19180520", "19093549", "19135726", "19204461", "19115807", "19112569"}   # Pavelková, Jiří Beneš, TM (2×), Petr Schejbal, Vladimír Kremel, Jaroslav Čermák, Femida, Martin Petlach, Adam Horák, Marek Bijok, Karel Budín („Martina“), Martin Kršňák, Luboš Rezek, Jana Barčuková, Tomáš Tvoroch (RK Evropa), Bohumír Kocián, Lukáš Kuchař, Oleksandr Dyrma, Martin Lubas, Karel Michel
 # Krátká jména RK – musí se shodovat s celým jménem prodávajícího (v textu se nehledají)
 RK_SELLERS_EXACT = {"tm"}
+# Telefonní čísla nahlášených RK (9 číslic) – hledají se v textu inzerátu i v telefonu
+RK_PHONE_NUMBERS = {"724220773"}
 
 # Inzeráty, kde majitel výslovně nechce RK – vyřadit (nemá smysl volat)
 _RK = r"(?<!\w)r\.?\s?k\b\.?"         # RK, R.K, R.K., R. K.
@@ -409,6 +411,10 @@ def _classify(item, seller_counts):
             return "rk", f"na seznamu RK ({name})"
     if seller.strip() in RK_SELLERS_EXACT:
         return "rk", f"na seznamu RK ({item.get('seller')})"
+    _digits = re.sub(r"[\s./-]", "", " ".join(str(item.get(k) or "") for k in ("title", "desc", "desc_full", "phone")))
+    for _ph in RK_PHONE_NUMBERS:
+        if _ph in _digits:
+            return "rk", f"telefon nahlášené RK ({_ph})"
     if item.get("seller_id") and str(item["seller_id"]) in RK_SELLER_IDS:
         return "rk", f"nahlášená RK (ID {item['seller_id']})"
     if re.search(r"(?<!\w)(rk|r\.k\.?|realitka|reality|infolinka)(?!\w)", seller):
