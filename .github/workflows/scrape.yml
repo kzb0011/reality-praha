@@ -21,6 +21,11 @@ jobs:
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      - name: RUIAN (jen kdyz existuje tools/ruian_todo)
+        if: hashFiles('tools/ruian_todo') != ''
+        continue-on-error: true
+        timeout-minutes: 4
+        run: python tools/ruian.py
       - name: Ulozit data
         run: |
           git config user.name "scraper-bot"
