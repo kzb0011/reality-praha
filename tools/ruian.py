@@ -16,14 +16,26 @@ def download():
     d = date.today().replace(day=1) - timedelta(days=1)
     for _ in range(4):
         url = f"https://vdp.cuzk.cz/vymenny_format/soucasna/{d:%Y%m%d}_OB_{OBEC}_UKSH.xml.zip"
-        r = requests.get(url, timeout=300)
+        try:
+            r = requests.get(url, timeout=300)
+        except Exception as e:
+            print(url, "CHYBA", repr(e)); d = d.replace(day=1) - timedelta(days=1); continue
         print(url, r.status_code, len(r.content))
         if r.ok and r.content[:2] == b"PK":
             return url, r.content
         d = d.replace(day=1) - timedelta(days=1)
     sys.exit("nenalezeno")
 
-url, data = download()
+import traceback, atexit
+LOG = []
+_print = print
+def print(*a):  # noqa: A001 – log i do souboru, ať je vidět bez přístupu k Actions
+    LOG.append(" ".join(map(str, a))); _print(*a)
+atexit.register(lambda: (OUT / "log.txt").write_text("\n".join(LOG), "utf-8"))
+try:
+    url, data = download()
+except BaseException as e:
+    print("CHYBA stahování:", repr(e), traceback.format_exc()); raise
 z = zipfile.ZipFile(io.BytesIO(data)); name = z.namelist()[0]
 raw = z.read(name)
 if MODE == "sample":
