@@ -98,6 +98,12 @@ top 7 prodejů + 5 pronájmů. **Jen jistí soukromníci** (`seller_type == "sou
 - „Jak rychle se prodá“ **neměříme** – hlídač nevidí starší stránky Bazoše, zmizení inzerátu ≠ prodej. Bod 1 (kupci z poptávek) Bob nechce.
 - Žádné AI/tokeny – čistý Python v GitHub Actions.
 
+## Seznam bytových domů (RÚIAN, `tools/ruian.py`)
+Otevřená data ČÚZK (ArcGIS služba RÚIAN, vrstva StavebniObjekt má `pocetbytu`) → `docs/ruian/<cast>.csv`
+(adresa, počet bytů, podlaží, rok dokončení, výtah). **Žádní vlastníci ani osobní údaje** – hromadné vlastníky z katastru nedělat.
+Spuštění: v `tools/ruian.py` změnit `CAST`, vytvořit `tools/ruian_todo` a pushnout → proběhne jako krok v nejbližším `scrape` běhu;
+pak `tools/ruian_todo` zase smazat. Hotovo: Stodůlky (2 416 budov, 30 448 bytů).
+
 ## Rozhodnuto (neřešit znovu)
 - **Telefon z Bazoše se nezískává** – Bazoš číslo nevydává (ad-phone.php vrací 200 bez čísla). Bob: nezkoušet.
   `bazos_phone` jen vezme `tel:` odkaz, pokud je přímo ve stránce, a `idphone` jako `seller_id` – žádné další požadavky.
