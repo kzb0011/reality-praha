@@ -75,6 +75,10 @@ APP_NEWS_CREATE_CASES = False
 # Vlastníci, kteří aplikace neprodávají (big tech, média, banky, státní instituce).
 # Porovnává se s vývojářem/prodejcem v App Store (malými písmeny, stačí část).
 APP_OWNER_BLACKLIST = [
+    # 8. 12. 2026: velké / dobře financované firmy z falešného „vypadla z žebříčků“
+    "canva", "perplexity", "1&1", "united internet", "decathlon", "surfshark", "dashlane",
+    "giphy", "shutterstock", "bigo", "joyy", "inshot", "intsig", "speechify", "goodnotes",
+    "vsco", "timetree", "dext", "iris software",
     "apple", "google", "microsoft", "meta platforms", "facebook", "instagram", "whatsapp",
     "amazon", "samsung", "openai", "anthropic", "bytedance", "tiktok", "tencent", "alibaba",
     "netflix", "spotify", "uber", "lyft", "airbnb", "snap inc", "x corp", "twitter",

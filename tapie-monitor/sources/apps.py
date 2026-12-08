@@ -239,6 +239,14 @@ def run_charts(state, seen):
     st = state.setdefault("apps", {})
     st.pop("ranks", None)  # stará (objemná) historie – nahrazena kompaktní
     best = st.setdefault("best", {})       # aid -> [nejlepší pořadí za den, … dnes] (0 = mimo)
+    # Změna sledovaných kategorií → aplikace z vyřazených kategorií by po 10 dnech vypadaly
+    # jako „vypadla z žebříčků“ (chyba 3. 12. 2026: 33 falešných případů). Historii proto smaž.
+    gsig = sorted(int(g) for g in config.APP_GENRES)
+    if st.get("genres") is not None and st["genres"] != gsig:
+        log("[app] změna kategorií – historie pořadí začíná znovu")
+        best.clear()
+        st.pop("best_day", None)
+    st["genres"] = gsig
     t = today()
     last_day = st.get("best_day")
     gap = 1

@@ -114,7 +114,11 @@ SYMBOLIC = [
 # Už proběhlé převzetí – jen inspirace, neposílá se
 DONE_WORDS = ["racheté", "a été repris", "reprise par", "übernommen", "übernimmt", "hat gekauft",
               "was acquired", "acquired by", "bought by", "sold to", "takes over", "took over",
-              "rilevat", "adquirid", "overgenomen", "převzal", "koupil", "koupila"]
+              "rilevat", "adquirid", "overgenomen", "převzal", "koupil", "koupila",
+              # 8. 12. 2026 (Bordeaux „has been sold for 1 euro“ – už prodáno)
+              "has been sold", "was sold", "sold for", "vendu pour", "cédé pour", "verkauft für",
+              "venduto per", "venduta per", "vendido por", "vendida por", "verkocht voor", "prodán za",
+              "prodána za"]
 
 ROUNDUP_WORDS = ["+++", "ticker", "newsletter", "roundup", "round-up", "weekly", "wochenrückblick",
                  "this week in", "news in brief", "in kürze", "en bref"]
