@@ -2300,5 +2300,29 @@
   "procedure": "💶 převzetí za symbolickou cenu – Tapie style („for 1 euro“)",
   "rating": "A",
   "size": "?"
+ },
+ {
+  "country": "CZ",
+  "date": "2026-12-09",
+  "grades": "AAA",
+  "key": "CZ:INS 18363/2026",
+  "link": "https://isir.justice.cz/isir/ueu/vysledek_lustrace.do?ic=01597515&aktualnost=AKTUALNI_I_UKONCENA",
+  "module": "FIRMA",
+  "name": "VPR Steelmont s.r.o.",
+  "procedure": "konkurs",
+  "rating": "A",
+  "size": "10–19 zaměstnanců"
+ },
+ {
+  "country": "?",
+  "date": "2026-12-09",
+  "grades": "AAA",
+  "key": "APP:635966718:drop",
+  "link": "https://apps.apple.com/de/app/memrise-sprachen-lernen/id635966718?uo=4",
+  "module": "APP",
+  "name": "Memrise: Sprachen lernen",
+  "procedure": "pokles v EU žebříčcích z #7 na #59",
+  "rating": "A",
+  "size": "18 100 hodnocení v App Store (obchod NL)"
  }
 ]
