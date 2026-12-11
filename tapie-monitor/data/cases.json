@@ -2324,5 +2324,41 @@
   "procedure": "pokles v EU žebříčcích z #7 na #59",
   "rating": "A",
   "size": "18 100 hodnocení v App Store (obchod NL)"
+ },
+ {
+  "country": "DE",
+  "date": "2026-12-11",
+  "grades": "AAA",
+  "key": "DIGI:57c7ac70db5c63fb",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSURxWXJ6YWg5V2J6elczRGdXb3lDOG0wQTlVSHNZLU96b1hKM1pfQ1RfUmw1NlN4OFlNMGU1Y3A1YkhyUzVEdS1LVFY5ajBzUkl5VFcwMWJEZzg2VTBmREpHNmZ5aWtDeFZpaXVzQ25iRDNyMDRNR2Fybm9aZGFPZU1fNzdXSjhPZS1mZ0hzcjPSAZYBQVVfeXFMT1BSUFp3b0J5SmJfT3h2WWFXTkU1TkU1MlkzRmhHb1NUbG9FZG5kRjZlQngyY0Y5SFNpTi1mamFiek1EeE5rVkNyQVYwck1ZVFltc1FfcWdWVEVMckk4SHhlTGt5NVBCcWhmZ2M3NG4yaE5LVGxXaC16Nm1SR1d2SElyNC1aSFZ5S19IOHJXeHplOS12dzNB?oc=5",
+  "module": "DIGITAL",
+  "name": "Premium Brot Bexbach",
+  "procedure": "správce hledá kupce („investor gesucht“)",
+  "rating": "A",
+  "size": "?"
+ },
+ {
+  "country": "EU?",
+  "date": "2026-12-11",
+  "grades": "AAA",
+  "key": "DIGI:fcc45f592241fc86",
+  "link": "https://www.trendingtopics.eu/stirtec-bankruptcy-3-8-million-euros/",
+  "module": "DIGITAL",
+  "name": "Graz Welding Technology Spin-Off Stirtec Goes Bankrupt With €3.8 Million in Debt",
+  "procedure": "insolvence / prodej / ukončení („insolvency“)",
+  "rating": "A",
+  "size": "33 zaměstnanců"
+ },
+ {
+  "country": "EU?",
+  "date": "2026-12-11",
+  "grades": "AAA",
+  "key": "DIGI:751268fac67aa737",
+  "link": "https://www.trendingtopics.eu/stirtec-konkurs-3-8-mio-euro/",
+  "module": "DIGITAL",
+  "name": "Grazer Schweißtechnik-Spin-off Stirtec ist mit 3,8 Mio. Euro Schulden pleite",
+  "procedure": "insolvence / prodej / ukončení („insolvenz“)",
+  "rating": "A",
+  "size": "33 zaměstnanců"
  }
 ]
