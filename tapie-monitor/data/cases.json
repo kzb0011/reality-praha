@@ -2396,5 +2396,53 @@
   "procedure": "správce hledá kupce („repreneur“)",
   "rating": "A",
   "size": "?"
+ },
+ {
+  "country": "?",
+  "date": "2026-12-13",
+  "grades": "AAA",
+  "key": "APP:388686726:drop",
+  "link": "https://apps.apple.com/de/app/mvv-app/id388686726?uo=4",
+  "module": "APP",
+  "name": "MVV-App",
+  "procedure": "pokles v EU žebříčcích z #16 na #67",
+  "rating": "A",
+  "size": "27 079 hodnocení v App Store (obchod DE)"
+ },
+ {
+  "country": "?",
+  "date": "2026-12-13",
+  "grades": "AAA",
+  "key": "APP:307861492:drop",
+  "link": "https://apps.apple.com/de/app/map-my-walk-walking-tracker/id307861492?uo=4",
+  "module": "APP",
+  "name": "Map My Walk: Walking Tracker",
+  "procedure": "pokles v EU žebříčcích z #13 na #66",
+  "rating": "A",
+  "size": "12 245 hodnocení v App Store (obchod IE)"
+ },
+ {
+  "country": "?",
+  "date": "2026-12-13",
+  "grades": "AAA",
+  "key": "APP:335023774:drop",
+  "link": "https://apps.apple.com/de/app/sap-concur/id335023774?uo=4",
+  "module": "APP",
+  "name": "SAP Concur",
+  "procedure": "pokles v EU žebříčcích z #25 na #79",
+  "rating": "A",
+  "size": "40 004 hodnocení v App Store (obchod FR)"
+ },
+ {
+  "country": "EU?",
+  "date": "2026-12-13",
+  "grades": "AAA",
+  "key": "DIGI:543f76585d47496e",
+  "link": "https://www.trendingtopics.eu/fricke-e-bike-insolvenz-investorensuche/",
+  "module": "DIGITAL",
+  "name": "E-Bike-Krise erreicht den Fachhandel",
+  "procedure": "správce hledá kupce („investorensuche“)",
+  "rating": "A",
+  "size": "?"
  }
 ]
