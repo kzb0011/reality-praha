@@ -2444,5 +2444,65 @@
   "procedure": "správce hledá kupce („investorensuche“)",
   "rating": "A",
   "size": "?"
+ },
+ {
+  "country": "?",
+  "date": "2026-12-14",
+  "grades": "AAA",
+  "key": "APP:445338486:drop",
+  "link": "https://apps.apple.com/de/app/lovoo-dating-flirt-chat/id445338486?uo=4",
+  "module": "APP",
+  "name": "LOVOO: Dating, Flirt & Chat",
+  "procedure": "pokles v EU žebříčcích z #4 na #59",
+  "rating": "A",
+  "size": "135 235 hodnocení v App Store (obchod DE)"
+ },
+ {
+  "country": "DE",
+  "date": "2026-12-14",
+  "grades": "AAA",
+  "key": "DIGI:e04c5fcd17e00bc3",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMmFUWW10TVhTZXNVbFZxek1fSmNhblpISHJQS2xqUTBRV2o4UGV4TElwSms0SHJqM1REbGFzaEdZeGJ6ZHo0RTZSRHNRRlZ3LWZlQmtHSzBTb1dYVDZXUVgzNVNWZ0JxU2VmdDJfVkNsRU51UWk4dzIzbFhaaTdGQjJ1YzV0ekxtTGtaWlBtY2xoUWM4dlNIQmZockRBYUFTTlFNbFRSUVczTFpnNEcxdGY2Mm1XRG5DQnd1YjZiQ21kNjRPcmc?oc=5",
+  "module": "DIGITAL",
+  "name": "Capricorn aus Düsseldorf",
+  "procedure": "insolvence / prodej / ukončení („insolvent“)",
+  "rating": "A",
+  "size": "200 zaměstnanců"
+ },
+ {
+  "country": "FR",
+  "date": "2026-12-14",
+  "grades": "AAA",
+  "key": "DIGI:a8a2734da3ad3af6",
+  "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOWDE1bnJCSkZjbmdfN3RQS3pvempXU2ZXQWdTYnUxdl84clN5aU9Mdlk0Vk9lSm01UWZ1aVRSWVB5cTdadmdHdXF3WUJJMWJxZVVxNHFSeDIzR2xVZmpSbHlCVERBdFhhbXA3X3A1bXF5RnZuREpoU0hONkNHWXpBcXEwcGIzTEMwVE5hbnF1UmVUbFRZY01SZ2h2RXlRdXloWVdXZWlfZnVoUTNGUXI3NDdkR20xNnhIYUJXZVJKQ05PTm5lQTZQTll0clFSSE9hS3RfYmJaOVpMMzNJeWtEZWFfUnQ4di1VQmhVQkdqY2xjejM1dFJXVGVQNVRYb3hDVUE?oc=5",
+  "module": "DIGITAL",
+  "name": "La marque rennaise de vêtements écoresponsables Later cherche un repreneur",
+  "procedure": "správce hledá kupce („repreneur“)",
+  "rating": "A",
+  "size": "?"
+ },
+ {
+  "country": "FR",
+  "date": "2026-12-14",
+  "grades": "AAA",
+  "key": "DIGI:15e9f89bc5c6cb02",
+  "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPcUhiRjBGODR2TGl0dndyWklzY01Rdk55RnFxZ1VvOEVCSjlDVF9YOXh3RUhhNmgtT3c5WU16TU1mQ0tZTlJTbElaQzBtQ1dzVXpaUF96OWNmcnI3Y0tFZlNLX3ZRM3lTdkY4b25MdWdfbmtwaDBNd21zLV9peF91N1d5MHNWN0NZcDBTR1QzZ3dMU0tWckxJc3FYU0poUjRjcGY1V0s4dFBSR1dEMnJnVWw2S3ROSlg3UXh4WDlVTC05NDJxR3RBZTV2ektqU3FlbFdSejdGR0hxZTZXWTREVU02MHh0ZW93ODREU3BjcHluRjhDNU5GZ2xicTJlVWpVMmtEeUhldV9jYURHQVI4RWV5NWZHYXFHRjNyRGRqRmp6TlJIQXRNMWRUSl9ldmR4YUxFQU5ucEd4TktnWnZJMS1vay1rYV9tVUxr?oc=5",
+  "module": "DIGITAL",
+  "name": "Fermeture de GiFi",
+  "procedure": "správce hledá kupce („repreneur“)",
+  "rating": "A",
+  "size": "?"
+ },
+ {
+  "country": "FR",
+  "date": "2026-12-14",
+  "grades": "AAA",
+  "key": "DIGI:389805f2817c603d",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQS1U2NUFYNzkyblRMalNMaENNYTJ3MWxDVGJETEU4cktFVEZCNVY4TnN4ZE5lUFVENC1NZkFieUZuTGF2UTNwQ04ydkRHZk02cXhvT3ZQQnVUdEZIZEZjTVNzWXhqTjJfZ1AxNUFkdWdjTTdKZ0VreHM2SWJQV1hud0MtSkVpaDFZTU5FcWV3?oc=5",
+  "module": "DIGITAL",
+  "name": "Colomars",
+  "procedure": "správce hledá kupce („repreneur“)",
+  "rating": "A",
+  "size": "?"
  }
 ]
