@@ -2516,5 +2516,41 @@
   "procedure": "správce hledá kupce („doorstart“)",
   "rating": "A",
   "size": "?"
+ },
+ {
+  "country": "FR",
+  "date": "2026-12-17",
+  "grades": "AAA",
+  "key": "DIGI:c0d4896aa5db447d",
+  "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNSnR5akNIWXJOWHhrLV9nd3g0NFJGYkFGdTNFWmFYUzAtRnlYSTdTQnZTMFhNMnZIUzdoUVpPbGY2WVNOOFdRMGN2VUNIRk9xZWZtSXNsS1V0emFkZkFRbmxFWFlxS19yc1dZV05UY0ttclNiODA5ODRwNXZsNTdJUng4VlFnbUR3M3hDYXpQVGhNVEFqWjRzYlk5X3o3X1NTTXpoTFhCZkpUd3Z4SDRvZS1Vcl9paHJISkhRcjZyY3I1bjAxN3JVLUoyVnpnMHdTQ2l3RjVPNlR6MFlDcXp0ODhKRlBlRGZSQXlfcnAwbmtPalBxNm5QLUxSQWNlazc3Ti15VFFR?oc=5",
+  "module": "DIGITAL",
+  "name": "BHV",
+  "procedure": "💶 převzetí za symbolickou cenu – Tapie style („euro symbolique“)",
+  "rating": "A",
+  "size": "?"
+ },
+ {
+  "country": "FR",
+  "date": "2026-12-17",
+  "grades": "AAA",
+  "key": "DIGI:6429b471271216c5",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWWt6RElfWG9aVTUxSXZQOG5QZjVfNW5GUzBzbWwzQ3J6T19MYmJGTl81YnZrczl5QVRJMVIxMEIzVlJyb3liR2pjd1lKVExqbmVydk42V1IxbURUNDlWT0cwTEI5WDI0c2VGZDlmX0lSNk1WOHZVSHEyZTNyVEtlblJVVHRuLUF1ZHR5VWk1amZXMVBybzNXVDJCY05TdUVxRDRzQkF6eHZBZw?oc=5",
+  "module": "DIGITAL",
+  "name": "Frédéric Merlin lâche la marque BHV pour 1 euro symbolique, sept grands magasins",
+  "procedure": "💶 převzetí za symbolickou cenu – Tapie style („euro symbolique“)",
+  "rating": "A",
+  "size": "?"
+ },
+ {
+  "country": "EU?",
+  "date": "2026-12-17",
+  "grades": "AAA",
+  "key": "DIGI:8c87e142820144a6",
+  "link": "https://www.trendingtopics.eu/forto-insolvency-logistics-unicorn/",
+  "module": "DIGITAL",
+  "name": "Once Worth $2.1 Billion, Berlin Logistics Unicorn Forto Files for Insolvency",
+  "procedure": "insolvence / prodej / ukončení („insolvency“)",
+  "rating": "A",
+  "size": "650 uživatelů/zákazníků, 80 zaměstnanců"
  }
 ]
