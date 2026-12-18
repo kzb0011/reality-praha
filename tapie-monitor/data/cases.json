@@ -2552,5 +2552,29 @@
   "procedure": "insolvence / prodej / ukončení („insolvency“)",
   "rating": "A",
   "size": "650 uživatelů/zákazníků, 80 zaměstnanců"
+ },
+ {
+  "country": "?",
+  "date": "2026-12-18",
+  "grades": "AAA",
+  "key": "APP:1462277793:drop",
+  "link": "https://apps.apple.com/de/app/alpha-progression-muskelaufbau/id1462277793?uo=4",
+  "module": "APP",
+  "name": "Alpha Progression Muskelaufbau",
+  "procedure": "pokles v EU žebříčcích z #24 na #86",
+  "rating": "A",
+  "size": "12 413 hodnocení v App Store (obchod DE)"
+ },
+ {
+  "country": "NL",
+  "date": "2026-12-18",
+  "grades": "AAA",
+  "key": "DIGI:294bec1b5b1a87aa",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbEtnc1JRYXlVbDd4SEF4ZmpTZTlwR2d0eHFtNkY2Z1B0cVJKU2NUTnpIUmp2dmJobmJ3OHR3S0JKZ0lJRkpjYld5VmlxOFcxWWtrMGhSeHJHWHh4eG85T0ZTaG8zMzVJSTVaRjBrdlBDLXp5QjZBNGhGVnNRdE5VYnVmcnJvMHhEeG5yMVM3WTRwZUdKTHpLU25BVHdSRmxVNUY1SUxzajAtRFNBdDlF?oc=5",
+  "module": "DIGITAL",
+  "name": "75 duizend euro betaald voor doorstart webshop kamerplanten en potten",
+  "procedure": "správce hledá kupce („doorstart“)",
+  "rating": "A",
+  "size": "?"
  }
 ]
