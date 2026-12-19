@@ -2576,5 +2576,17 @@
   "procedure": "správce hledá kupce („doorstart“)",
   "rating": "A",
   "size": "?"
+ },
+ {
+  "country": "?",
+  "date": "2026-12-19",
+  "grades": "AAA",
+  "key": "APP:291890420:drop",
+  "link": "https://apps.apple.com/de/app/map-my-run-running-tracker/id291890420?uo=4",
+  "module": "APP",
+  "name": "Map My Run: Running Tracker",
+  "procedure": "pokles v EU žebříčcích z #12 na #64",
+  "rating": "A",
+  "size": "22 661 hodnocení v App Store (obchod IE)"
  }
 ]
