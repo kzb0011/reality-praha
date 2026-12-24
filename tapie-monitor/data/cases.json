@@ -2588,5 +2588,29 @@
   "procedure": "pokles v EU žebříčcích z #12 na #64",
   "rating": "A",
   "size": "22 661 hodnocení v App Store (obchod IE)"
+ },
+ {
+  "country": "?",
+  "date": "2026-12-24",
+  "grades": "AAA",
+  "key": "APP:964833134:drop",
+  "link": "https://apps.apple.com/de/app/klassly/id964833134?uo=4",
+  "module": "APP",
+  "name": "Klassly",
+  "procedure": "pokles v EU žebříčcích z #17 na #68",
+  "rating": "A",
+  "size": "78 867 hodnocení v App Store (obchod FR)"
+ },
+ {
+  "country": "EU?",
+  "date": "2026-12-24",
+  "grades": "AAA",
+  "key": "DIGI:6f98a9c35ab9145e",
+  "link": "https://www.trendingtopics.eu/bhs-technologies-pleite-roboticscope/",
+  "module": "DIGITAL",
+  "name": "Tiroler Robotermikroskop-Startup BHS Technologies ist mit 3,7 Mio. Euro Schulden",
+  "procedure": "správce hledá kupce („investorensuche“)",
+  "rating": "A",
+  "size": "38 zaměstnanců"
  }
 ]
