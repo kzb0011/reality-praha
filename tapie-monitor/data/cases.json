@@ -2612,5 +2612,53 @@
   "procedure": "správce hledá kupce („investorensuche“)",
   "rating": "A",
   "size": "38 zaměstnanců"
+ },
+ {
+  "country": "?",
+  "date": "2026-12-25",
+  "grades": "AAA",
+  "key": "APP:666822519:drop",
+  "link": "https://apps.apple.com/de/app/bmi-rechner-gewichtskontrolle/id666822519?uo=4",
+  "module": "APP",
+  "name": "BMI Rechner Gewichtskontrolle",
+  "procedure": "pokles v EU žebříčcích z #7 na #75",
+  "rating": "A",
+  "size": "14 646 hodnocení v App Store (obchod FR)"
+ },
+ {
+  "country": "?",
+  "date": "2026-12-25",
+  "grades": "AAA",
+  "key": "APP:956752981:drop",
+  "link": "https://apps.apple.com/de/app/meine-barmer/id956752981?uo=4",
+  "module": "APP",
+  "name": "Meine BARMER",
+  "procedure": "pokles v EU žebříčcích z #8 na #58",
+  "rating": "A",
+  "size": "183 288 hodnocení v App Store (obchod DE)"
+ },
+ {
+  "country": "?",
+  "date": "2026-12-25",
+  "grades": "AAA",
+  "key": "APP:1331861040:drop",
+  "link": "https://apps.apple.com/de/app/social-schools/id1331861040?uo=4",
+  "module": "APP",
+  "name": "Social Schools",
+  "procedure": "pokles v EU žebříčcích z #2 na #61",
+  "rating": "A",
+  "size": "34 366 hodnocení v App Store (obchod NL)"
+ },
+ {
+  "country": "?",
+  "date": "2026-12-25",
+  "grades": "AAA",
+  "key": "APP:1370422527:drop",
+  "link": "https://apps.apple.com/de/app/harmonie-moi/id1370422527?uo=4",
+  "module": "APP",
+  "name": "Harmonie & moi",
+  "procedure": "pokles v EU žebříčcích z #19 na #71",
+  "rating": "A",
+  "size": "22 316 hodnocení v App Store (obchod FR)"
  }
 ]
