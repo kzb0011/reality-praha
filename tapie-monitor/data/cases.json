@@ -2660,5 +2660,41 @@
   "procedure": "pokles v EU žebříčcích z #19 na #71",
   "rating": "A",
   "size": "22 316 hodnocení v App Store (obchod FR)"
+ },
+ {
+  "country": "?",
+  "date": "2026-12-26",
+  "grades": "AAA",
+  "key": "APP:1555501888:drop",
+  "link": "https://apps.apple.com/de/app/fressnapf-app/id1555501888?uo=4",
+  "module": "APP",
+  "name": "Fressnapf App",
+  "procedure": "pokles v EU žebříčcích z #3 na #55",
+  "rating": "A",
+  "size": "156 202 hodnocení v App Store (obchod DE)"
+ },
+ {
+  "country": "?",
+  "date": "2026-12-26",
+  "grades": "AAA",
+  "key": "APP:489472613:drop",
+  "link": "https://apps.apple.com/de/app/all-accor-hotels-urlaub/id489472613?uo=4",
+  "module": "APP",
+  "name": "ALL Accor Hotels & Urlaub",
+  "procedure": "pokles v EU žebříčcích z #30 na #83",
+  "rating": "A",
+  "size": "111 552 hodnocení v App Store (obchod FR)"
+ },
+ {
+  "country": "?",
+  "date": "2026-12-26",
+  "grades": "AAA",
+  "key": "APP:378479081:drop",
+  "link": "https://apps.apple.com/de/app/billa/id378479081?uo=4",
+  "module": "APP",
+  "name": "BILLA",
+  "procedure": "pokles v EU žebříčcích z #2 na #59",
+  "rating": "A",
+  "size": "17 234 hodnocení v App Store (obchod AT)"
  }
 ]
