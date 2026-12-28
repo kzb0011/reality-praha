@@ -2708,5 +2708,29 @@
   "procedure": "pokles v EU žebříčcích z #13 na #70",
   "rating": "A",
   "size": "57 094 hodnocení v App Store (obchod NL)"
+ },
+ {
+  "country": "?",
+  "date": "2026-12-28",
+  "grades": "AAA",
+  "key": "APP:1089299986:drop",
+  "link": "https://apps.apple.com/de/app/simpleclub-die-lernapp/id1089299986?uo=4",
+  "module": "APP",
+  "name": "simpleclub - Die Lernapp",
+  "procedure": "pokles v EU žebříčcích z #27 na #84",
+  "rating": "A",
+  "size": "13 371 hodnocení v App Store (obchod DE)"
+ },
+ {
+  "country": "?",
+  "date": "2026-12-28",
+  "grades": "AAA",
+  "key": "APP:6464310701:drop",
+  "link": "https://apps.apple.com/de/app/vvs-mobil-fahrplan-tickets/id6464310701?uo=4",
+  "module": "APP",
+  "name": "VVS Mobil - Fahrplan & Tickets",
+  "procedure": "pokles v EU žebříčcích z #36 na #90",
+  "rating": "A",
+  "size": "19 645 hodnocení v App Store (obchod DE)"
  }
 ]
