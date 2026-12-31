@@ -2756,5 +2756,41 @@
   "procedure": "💶 převzetí za symbolickou cenu – Tapie style („for one euro“)",
   "rating": "A",
   "size": "?"
+ },
+ {
+  "country": "CZ",
+  "date": "2026-12-31",
+  "grades": "AAA",
+  "key": "CZ:INS 11437/2025",
+  "link": "https://isir.justice.cz/isir/ueu/vysledek_lustrace.do?ic=25778188&aktualnost=AKTUALNI_I_UKONCENA",
+  "module": "FIRMA",
+  "name": "BOHEMIA HEALING MARIENBAD WATERS a.s.",
+  "procedure": "konkurs",
+  "rating": "A",
+  "size": "20–24 zaměstnanců"
+ },
+ {
+  "country": "NL",
+  "date": "2026-12-31",
+  "grades": "AAA",
+  "key": "DIGI:fd6b08f23339a6b4",
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNWpnQ3A3bUxNbzNvb1dwS2RBSThaY2RrWTJ1cVp4SlIzNzk2bzItbjBHTlNCUXRYdVZKX0ZjYlVOSmFJSDZFX0wxYW5nWjJGQzhWTTdzLWpBTXE4STBWY3hZejE5alZqYUlIdTJnNnI5azFXbXdSLWxwNzJpMUo5ZUxtTGVKVlM1RTdXdWUtQVpJSmZwT2paM25vRWpVdjladm03WmFyM0hWTGxvOWNHSlBUSGZHUUJLeXhXUQ?oc=5",
+  "module": "DIGITAL",
+  "name": "Doorstart Hepro",
+  "procedure": "správce hledá kupce („doorstart“)",
+  "rating": "A",
+  "size": "?"
+ },
+ {
+  "country": "EU?",
+  "date": "2026-12-31",
+  "grades": "AAA",
+  "key": "DIGI:7eda4d947fc60b26",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE85OGdpUk80Y3djZVVWanlPQ000VzFFc2VfYTgxd2F3OXE4MndOZU5LNnJjc2xNU3o3Z0xlVW1hMXNoQ3I4SkNMT2tRNjlwd1RPel9UZ0JTeEF2eVMwV1NZeVpsNmYtZXJIVUNXR0gzeFpzT1BfZWc?oc=5",
+  "module": "DIGITAL",
+  "name": "Orlen finalizes acquisition of Grupa Azoty Polyolefins for a symbolic sum, assum",
+  "procedure": "💶 převzetí za symbolickou cenu – Tapie style („symbolic sum“)",
+  "rating": "A",
+  "size": "?"
  }
 ]
