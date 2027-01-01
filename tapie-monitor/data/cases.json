@@ -2792,5 +2792,77 @@
   "procedure": "💶 převzetí za symbolickou cenu – Tapie style („symbolic sum“)",
   "rating": "A",
   "size": "?"
+ },
+ {
+  "country": "?",
+  "date": "2027-01-01",
+  "grades": "AAA",
+  "key": "APP:6737470910:drop",
+  "link": "https://apps.apple.com/de/app/emma-learn-english/id6737470910?uo=4",
+  "module": "APP",
+  "name": "Emma: Learn English",
+  "procedure": "pokles v EU žebříčcích z #12 na #63",
+  "rating": "A",
+  "size": "23 240 hodnocení v App Store (obchod FR)"
+ },
+ {
+  "country": "?",
+  "date": "2027-01-01",
+  "grades": "AAA",
+  "key": "APP:1333473784:drop",
+  "link": "https://apps.apple.com/de/app/dak-app/id1333473784?uo=4",
+  "module": "APP",
+  "name": "DAK App",
+  "procedure": "pokles v EU žebříčcích z #22 na #96",
+  "rating": "A",
+  "size": "79 249 hodnocení v App Store (obchod DE)"
+ },
+ {
+  "country": "?",
+  "date": "2027-01-01",
+  "grades": "AAA",
+  "key": "APP:886645737:drop",
+  "link": "https://apps.apple.com/de/app/ns-international/id886645737?uo=4",
+  "module": "APP",
+  "name": "NS International",
+  "procedure": "pokles v EU žebříčcích z #13 na #67",
+  "rating": "A",
+  "size": "20 419 hodnocení v App Store (obchod NL)"
+ },
+ {
+  "country": "FR",
+  "date": "2027-01-01",
+  "grades": "AAA",
+  "key": "DIGI:898c6729c3c6b553",
+  "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxObFp6R1pURHc3TlJXOURhV3lKQ3hBUEdreVRxd3hHX19sdnpHNmkxUEV2elVOVWFWWnBSME93WjF2ekNkMjZuMkpad2RESFg4REs0Z0pWQzA4bVVMVW1ub2VGTFVqOWs5QmEtcGxUbjc4SGlTZWZKaXNkcVMyU002MDVBR3FOc21kMmFmVHZ2azFELTlHY2YycHQzd1dGaEN0RGU4U1U0WXdIVFAtVWtpYk5fdVlCZlhUcHN1aHI1MjlBMzVMbzlGTnhSREgwQ1dkVnhyNFk0VjFDSTlIMGR0VUxucm1nZ05wY0k1NGY1aENBTEk1X0x1MTVaRk9lX2lmR1Q1WWVzVlB5eDdjZTVreWNuekdVSDlFTDFhalZfXzVHcFVfMFNSZUo4di1DUWxTTjBqV3NsYk1CRm1tLXln?oc=5",
+  "module": "DIGITAL",
+  "name": "Nouveau repreneur pour Lamberet, le fabricant de camions frigorifiques échappe à",
+  "procedure": "správce hledá kupce („repreneur“)",
+  "rating": "A",
+  "size": "?"
+ },
+ {
+  "country": "NL",
+  "date": "2027-01-01",
+  "grades": "AAA",
+  "key": "DIGI:92b4247708ce5659",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWW9LSGdJTnBsM09ocjhkaTI0WUpXWThLYnN2aDd3VHBiSTRCVjNrWk4wWVBHc1hqbXphcjBGNmNyVGtnY2dvdnJwZkpxM1RwZVlOZndVWTkyRlVBTVRORF94TF82aWp2V3VaTFV0clFlc2tnNXlHWnNweDVqTnVJZEctVVFjRkNQTjdYNTJKbXhZaUVxcTFqTTRHbTVBT3o2X19FZTNMZE5sOEQ2SkdVcXhoRQ?oc=5",
+  "module": "DIGITAL",
+  "name": "Webwinkel fonQ verwacht ruim 10 miljoen euro omzet in eerste jaar na doorstart",
+  "procedure": "správce hledá kupce („doorstart“)",
+  "rating": "A",
+  "size": "?"
+ },
+ {
+  "country": "NL",
+  "date": "2027-01-01",
+  "grades": "AAA",
+  "key": "DIGI:7873af24d3a276a3",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeVFoekc5SGM1YUZWRXNYenhWQW5NbFBMODJ4MUEyUElRc1JuUlJ5d3FoRXI5QTJVUU82VW1LaGhMd2FyNXY5ckJKV214cGFLbmZvNHE0R3JPLVk4TV9TSHY0S19LbVRVNWxfck5PTFk1ODQxY1VjblVjOGdkN0xWdFFOZXlDaHVTYURZSU5ZWG1nVFRKSEczQk5QNXoyaGNKUWhSdzZrNWVhbzJrcTBwQXp5RkkxTk1FY0E?oc=5",
+  "module": "DIGITAL",
+  "name": "Westlandse faillissementen",
+  "procedure": "správce hledá kupce („doorstart“)",
+  "rating": "A",
+  "size": "?"
  }
 ]
