@@ -2864,5 +2864,17 @@
   "procedure": "správce hledá kupce („doorstart“)",
   "rating": "A",
   "size": "?"
+ },
+ {
+  "country": "?",
+  "date": "2027-01-02",
+  "grades": "AAA",
+  "key": "APP:1508277025:drop",
+  "link": "https://apps.apple.com/de/app/aok-mein-leben/id1508277025?uo=4",
+  "module": "APP",
+  "name": "AOK Mein Leben",
+  "procedure": "pokles v EU žebříčcích z #2 na #55",
+  "rating": "A",
+  "size": "12 566 hodnocení v App Store (obchod DE)"
  }
 ]
